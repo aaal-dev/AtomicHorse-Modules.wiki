@@ -4,5 +4,5 @@ Standard envelope generator with typical ADSR scheme (Attack time, Decay time, S
 
 Notes:
 * Attack is lineal. It is reaching the target level 10V.
-* Decay and release are exponential curves. I got formula from [Csound](https://csound.com/docs/manual/expcurve.html).
+* Decay and release are logarithmical curves. I got formula from [Csound](https://csound.com/docs/manual/logcurve.html).
 * Sustain continued until gate signal is get low. After that Release is started.
