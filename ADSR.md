@@ -1,5 +1,3 @@
-# ADSR
-
 ![ADSR](https://raw.githubusercontent.com/animeslave/AtomicHorseModules/master/pics/adsr.png)
 
 Standard envelope generator with typical ADSR scheme (Attack time, Decay time, Sustain level and Release time). More info about it you can easily find on [wiki](https://en.wikipedia.org/wiki/Envelope_(music)). 
